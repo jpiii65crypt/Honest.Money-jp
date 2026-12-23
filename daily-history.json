@@ -898,5 +898,14 @@
     "ltcDifficulty": 77657088.99418491,
     "dogeDifficulty": 35923440.48185052,
     "avgHashrate": 20914031499749.215
+  },
+  {
+    "date": "2026-12-23",
+    "ts": 1798003935566,
+    "ltcHeight": 3234709,
+    "dogeHeight": 6509940,
+    "ltcDifficulty": 77657088.99418491,
+    "dogeDifficulty": 44520016.59881626,
+    "avgHashrate": 20902318762037.504
   }
 ]
